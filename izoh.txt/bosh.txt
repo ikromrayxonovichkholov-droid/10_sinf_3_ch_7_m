@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <title>Bosh sahifa</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- QIZIL CHIZIQ -->
+    <div class="divider"></div>
+
+    <!-- ASOSIY MATN -->
+    <div class="content">
+        <p>02.02.2026-yil. 3-chorak.</p>
+
+        <h2>7-mavzu: Yaxlitlash funksiyalari</h2>
+
+        <p><b>117-sahifa</b></p>
+
+        <p>DARSNING REJASI:</p>
+        <ol>
+            <li>Sonni kasr qismi yoki butun songacha yaxlitlash mumkin.Yaxlitlash funksiyalarini sanang va nomlarini ayting.</li>
+            <li>INTEGER,ROUND,ROUNDUP,ROUNDOWN funksiyalarining vazifasi nimadan iborat?</li>
+            <li>Kitobingizni 117-sahifasidagi 8.36 rasm va 8.37-rasmlardagi yaxlitlash funksiyalarining vazifasini tushunib oling.</li>
+        </ol>
+    </div>
+
+</div>
+
+</body>
+</html>
+
